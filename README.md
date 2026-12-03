@@ -1,6 +1,6 @@
 # SigmaOS-mint-drivers
 
-Driver manager component for SigmaOS inspired by Linux Mint drivers
+Driver manager component for SigmaOS SigmaOS-native component
 
 - **Category:** Drivers & Hardware
 - **Engine:** driver_manager
