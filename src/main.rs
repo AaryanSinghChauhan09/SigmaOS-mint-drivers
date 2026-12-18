@@ -13,6 +13,8 @@ const BUILTIN_REGISTRY: &str = "\
 nvidia|nvidia-dkms|pci:10de:*|nvidia-smi|dkms
 amdgpu|mesa|pci:1002:*||
 iwlwifi|linux-firmware|net|iw|firmware
+realtek-nic|firmware-realtek|net||firmware
+sof-audio|firmware-sof-signed|audio||firmware
 broadcom-wl|broadcom-wl-dkms|pci:14e4:*||dkms
 hplip|hplip|printer|hp-setup|firmware
 ";

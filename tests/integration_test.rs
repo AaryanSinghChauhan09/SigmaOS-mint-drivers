@@ -52,3 +52,20 @@ fn cli_rejects_invalid_pci_and_missing_class() {
     assert!(!bad_pci.status.success());
     assert!(!missing_cls.status.success());
 }
+
+#[test]
+fn cli_plan_for_audio_includes_sof_firmware() {
+    // Arrange
+    let bin = env!("CARGO_BIN_EXE_SigmaOS-mint-drivers");
+
+    // Act
+    let out = Command::new(bin)
+        .args(["plan", "--class", "audio", "--json"])
+        .output()
+        .expect("run cli");
+
+    // Assert
+    assert!(out.status.success());
+    let stdout = String::from_utf8_lossy(&out.stdout);
+    assert!(stdout.contains("firmware-sof-signed"));
+}
