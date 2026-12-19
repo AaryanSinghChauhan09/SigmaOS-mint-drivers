@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mint-drivers-maintenance
-description: Maintain SigmaOS-mint-drivers (system): Driver manager component for SigmaOS SigmaOS-native component
+description: "Maintain SigmaOS-mint-drivers (system): Driver manager component for SigmaOS SigmaOS-native component"
 ---
 
 # SigmaOS-mint-drivers Maintenance & Parity Skill
