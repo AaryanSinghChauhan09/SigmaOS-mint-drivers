@@ -3,7 +3,7 @@ name = "SigmaOS-mint-drivers"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Driver manager component for SigmaOS SigmaOS-native component"
+description = "sigmaos-mint-drivers — hardware driver matcher & install planner CLI"
 upstream = []
 
 [contract]
