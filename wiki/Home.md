@@ -1,6 +1,6 @@
 # SigmaOS-mint-drivers
 
-Driver manager component for SigmaOS SigmaOS-native component
+sigmaos-mint-drivers — hardware driver matcher & install planner CLI.
 
 ## Overview
 
