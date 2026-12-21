@@ -4,7 +4,7 @@ sigmaos-mint-drivers — hardware driver matcher & install planner CLI.
 
 ## Overview
 
-`SigmaOS-mint-drivers` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-mint-drivers` — sigmaos-mint-drivers — hardware driver matcher & install planner CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
