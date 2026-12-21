@@ -7,7 +7,7 @@ description = "sigmaos-mint-drivers — hardware driver matcher & install planne
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-mint-drivers"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
