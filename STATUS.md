@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Driver manager component for SigmaOS SigmaOS-native component
+- **Description:** sigmaos-mint-drivers — hardware driver matcher & install planner CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-mint-drivers` · Version `0.1.0` · Kind `-mint-drivers` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
