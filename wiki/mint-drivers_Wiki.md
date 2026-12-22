@@ -6,7 +6,7 @@ sigmaos-mint-drivers — hardware driver matcher & install planner CLI
 
 SigmaOS-mint-drivers is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-mint-drivers`
 
 **Depends on:** `SigmaOS-system`
 
