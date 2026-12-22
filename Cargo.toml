@@ -3,7 +3,7 @@ name = "SigmaOS-mint-drivers"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS mint-drivers component - backend dispatch"
+description = "sigmaos-mint-drivers — hardware driver matcher & install planner CLI"
 
 [lib]
 name = "mint_drivers"
