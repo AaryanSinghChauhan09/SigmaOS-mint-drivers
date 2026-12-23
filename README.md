@@ -1,6 +1,6 @@
 # SigmaOS-mint-drivers
 
-- **Description:** sigmaos-mint-drivers — hardware driver matcher & install planner CLI
+- **Description:** Hardware driver matcher & install planner CLI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~601 non-empty LOC
 - **Tests:** `tests/` present

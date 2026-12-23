@@ -1,6 +1,6 @@
 # SigmaOS-mint-drivers Component Wiki
 
-sigmaos-mint-drivers — hardware driver matcher & install planner CLI
+Hardware driver matcher & install planner CLI
 
 ## Overview
 
