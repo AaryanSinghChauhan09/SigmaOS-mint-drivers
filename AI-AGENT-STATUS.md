@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-mint-drivers
-- **Description:** sigmaos-mint-drivers — hardware driver matcher & install planner CLI
+- **Description:** Hardware driver matcher & install planner CLI
 - **Implementation:** Rust — 4 source file(s), ~672 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(status): add Debian-track readiness section (2026-12-23)
+- **Last commit:** docs: strip name-prefix from component description (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
