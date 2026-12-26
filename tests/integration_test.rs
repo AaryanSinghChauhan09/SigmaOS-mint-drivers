@@ -69,3 +69,27 @@ fn cli_plan_for_audio_includes_sof_firmware() {
     let stdout = String::from_utf8_lossy(&out.stdout);
     assert!(stdout.contains("firmware-sof-signed"));
 }
+
+#[test]
+fn cli_version_and_dry_run_plan_json() {
+    // Arrange
+    let bin = env!("CARGO_BIN_EXE_SigmaOS-mint-drivers");
+
+    // Act
+    let ver = Command::new(bin)
+        .arg("--version")
+        .output()
+        .expect("run version");
+    let dry = Command::new(bin)
+        .args(["plan", "--class", "net", "--dry-run", "--json"])
+        .output()
+        .expect("run dry-run");
+
+    // Assert
+    assert!(ver.status.success());
+    assert!(String::from_utf8_lossy(&ver.stdout).contains("sigmaos-mint-drivers"));
+    assert!(dry.status.success());
+    let stdout = String::from_utf8_lossy(&dry.stdout);
+    assert!(stdout.contains("\"dry_run\":true"));
+    assert!(stdout.contains("linux-firmware"));
+}

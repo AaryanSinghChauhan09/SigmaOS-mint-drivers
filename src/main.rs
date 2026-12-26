@@ -33,8 +33,8 @@ fn print_usage() {
          USAGE:\n\
            sigmaos-mint-drivers list-drivers [--registry <file>] [--json]\n\
            sigmaos-mint-drivers match --class <cls> [--pci <vvvv:dddd>] [--usb <vvvv:pppp>] [--modalias <m>] [--registry <file>] [--json]\n\
-           sigmaos-mint-drivers plan --class <cls> [--pci <vvvv:dddd>] [--usb <vvvv:pppp>] [--modalias <m>] [--registry <file>] [--json]\n\
-           sigmaos-mint-drivers --help"
+           sigmaos-mint-drivers plan --class <cls> [--pci <vvvv:dddd>] [--usb <vvvv:pppp>] [--modalias <m>] [--registry <file>] [--json] [--dry-run]\n\
+           sigmaos-mint-drivers --help | --version"
     );
 }
 
@@ -68,6 +68,7 @@ struct QueryOpts {
     modalias: Option<String>,
     registry: Option<String>,
     json: bool,
+    dry_run: bool,
 }
 
 fn parse_query_opts(args: &[String]) -> Result<QueryOpts, String> {
@@ -78,6 +79,7 @@ fn parse_query_opts(args: &[String]) -> Result<QueryOpts, String> {
         modalias: None,
         registry: None,
         json: false,
+        dry_run: false,
     };
     let mut i = 0;
     while i < args.len() {
@@ -121,6 +123,7 @@ fn parse_query_opts(args: &[String]) -> Result<QueryOpts, String> {
                 );
             }
             "--json" => opts.json = true,
+            "--dry-run" => opts.dry_run = true,
             other => return Err(format!("unknown argument '{other}'")),
         }
         i += 1;
@@ -131,6 +134,10 @@ fn parse_query_opts(args: &[String]) -> Result<QueryOpts, String> {
 fn run_native(args: &[String]) -> Result<(), String> {
     if args.is_empty() || args[0] == "-h" || args[0] == "--help" {
         print_usage();
+        return Ok(());
+    }
+    if args[0] == "-V" || args[0] == "--version" {
+        println!("sigmaos-mint-drivers {}", env!("CARGO_PKG_VERSION"));
         return Ok(());
     }
 
@@ -193,8 +200,15 @@ fn run_native(args: &[String]) -> Result<(), String> {
                 let plan = reg.install_plan(&[dev]);
                 if opts.json {
                     let pkgs: Vec<String> = plan.iter().map(|p| json_escape(p)).collect();
-                    println!("{{\"packages\":[{}]}}", pkgs.join(","));
+                    if opts.dry_run {
+                        println!("{{\"dry_run\":true,\"packages\":[{}]}}", pkgs.join(","));
+                    } else {
+                        println!("{{\"packages\":[{}]}}", pkgs.join(","));
+                    }
                 } else {
+                    if opts.dry_run {
+                        println!("# dry-run: would install {}", plan.join(" "));
+                    }
                     for p in plan {
                         println!("{p}");
                     }
