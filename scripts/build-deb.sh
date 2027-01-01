@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Hardware driver matcher & install planner CLI
- Hardware driver matcher & install planner CLI
+ SigmaOS component: Hardware driver matcher & install planner CLI
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
