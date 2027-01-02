@@ -1,6 +1,7 @@
 ## SigmaOS-mint-drivers
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mint-drivers — Development Plan
 - [mint-drivers_Wiki](mint-drivers_Wiki.md) — SigmaOS-mint-drivers Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-mint-drivers — Regression Matrix
 - [SIGMAOS-MINT-DRIVERS_Wiki](SIGMAOS-MINT-DRIVERS_Wiki.md) — SigmaOS-SigmaOS-mint-drivers Component Wiki
